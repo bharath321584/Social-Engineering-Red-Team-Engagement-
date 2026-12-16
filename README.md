@@ -5,7 +5,23 @@
 The **Social Engineering Red Team Engagement** is a hands-on cybersecurity project designed to understand, simulate, and analyze social engineering attack techniques in an authorized and controlled laboratory environment.
 
 The project explores how attackers may exploit human behavior through social engineering techniques and how organizations can identify, assess, and reduce these risks through security awareness and defensive practices.
+## Project Architecture
 
+The following diagram illustrates the local lab environment and project workflow.
+
+```mermaid
+flowchart TD
+    A[Security Operator] --> B[Ubuntu WSL2]
+    B --> C[Docker Compose]
+    C --> D[Meridian Target]
+    C --> E[GoPhish]
+    E --> F[MailHog]
+    B --> G[Reconnaissance Tools]
+    D --> H[Evidence and Analysis]
+    F --> H
+    G --> H
+    H --> I[Final Report]
+```
 ## Project Objectives
 
 - Understand the social engineering attack lifecycle.
